@@ -42,7 +42,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="1095" height="772" alt="Screenshot 2026-11-29 214810" src="https://github.com/user-attachments/assets/b7c6abe6-ae5b-4694-add0-d1c914e09ca6" />
+ <img width="1095" height="772" alt="Screenshot 2026-11-29 214810" src="https://github.com/user-attachments/assets/ba66db35-0738-4f12-ac74-46c618e4d91d" />
+
 
  
  ## RESULT
